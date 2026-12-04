@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">PAW ROOM</title>
+  <desc id="desc">อาหาร ขนม และของใช้สำหรับสัตว์เลี้ยง</desc>
+  <rect width="1200" height="630" fill="#f4efe4"/>
+  <rect x="34" y="34" width="1132" height="562" rx="28" fill="#24211c" stroke="#fffdf8" stroke-width="12"/>
+  <rect x="82" y="82" width="366" height="466" rx="24" fill="#d60068" stroke="#fffdf8" stroke-width="12"/>
+  <rect x="496" y="82" width="622" height="466" rx="24" fill="#c8ee3d" stroke="#fffdf8" stroke-width="12"/>
+  <text x="118" y="224" fill="#fffdf8" font-family="Arial Black, Arial, sans-serif" font-size="78" font-weight="900">PAW</text>
+  <text x="118" y="304" fill="#c8ee3d" font-family="Arial Black, Arial, sans-serif" font-size="78" font-weight="900">ROOM</text>
+  <text x="554" y="244" fill="#24211c" font-family="Arial, sans-serif" font-size="42" font-weight="700">ของที่น้องใช้ทุกวัน</text>
+  <text x="554" y="318" fill="#24211c" font-family="Arial, sans-serif" font-size="27">อาหาร ขนม และของใช้สำหรับสัตว์เลี้ยง</text>
+  <text x="554" y="458" fill="#24211c" font-family="Arial, sans-serif" font-size="24" font-weight="700">PAW ROOM Co., Ltd.</text>
+</svg>
