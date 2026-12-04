@@ -9,6 +9,7 @@ const categoryLinks = [
   { key: 'cat-food', label: 'อาหารแมว' },
   { key: 'dog-daily', label: 'ของใช้สุนัข' },
   { key: 'cat-daily', label: 'ของใช้แมว' },
+  { key: 'fish', label: 'ของใช้ปลา' },
 ];
 
 const price = new Intl.NumberFormat('th-TH');

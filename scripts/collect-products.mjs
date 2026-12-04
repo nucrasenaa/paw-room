@@ -26,6 +26,12 @@ const sourcePages = [
     url: 'https://www.central.co.th/en/home-lifestyle/pet-supplies/cats',
   },
   {
+    category: 'fish',
+    label: 'ของใช้สำหรับปลา',
+    take: 10,
+    url: 'https://www.central.co.th/en/home-lifestyle/pet-supplies/aquatics-fishes',
+  },
+  {
     category: 'pet-home',
     label: 'ของใช้สัตว์เลี้ยง',
     take: 18,
@@ -112,7 +118,7 @@ for (const page of sourcePages) {
   for (const product of hits) {
     if (records.length >= 60) break;
     const record = toRecord(product, page);
-    if (!record.id || !record.imageUrl || !record.price || seen.has(record.id)) continue;
+    if (!record.id || !record.imageUrl || !record.price || record.price > 1500 || seen.has(record.id)) continue;
     seen.add(record.id);
     records.push(record);
   }
